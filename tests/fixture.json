@@ -1,0 +1,26 @@
+{
+  "sampleKind": "file",
+  "sampleFile": "sample.pdf",
+  "sampleOptions": {},
+  "mock": {
+    "/rest/pdf_to_docx": {
+      "__binary": "UEsgbW9jayBkb2N4",
+      "cost": 30
+    }
+  },
+  "expect": {
+    "크기(bytes)": 12
+  },
+  "expectedRows": [
+    {
+      "입력값": "sample.pdf",
+      "저장 파일": "out\\pdf-to-docx-batch_sample.pdf.docx",
+      "크기(bytes)": 12,
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/pdf_to_docx"
+  ],
+  "expectedFirstParams": {}
+}

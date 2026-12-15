@@ -1,0 +1,40 @@
+{
+  "id": "apick-pdf-to-docx-batch",
+  "bin": "pdf-to-docx-batch",
+  "title": "PDF → DOCX 일괄 변환",
+  "description": "PDF 파일을 편집 가능한 워드(.docx)로 변환해 저장합니다.",
+  "usage": "<.pdf 파일 또는 폴더...>",
+  "input": {
+    "type": "file",
+    "normalize": "none"
+  },
+  "options": [],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/pdf_to_docx",
+      "params": {},
+      "files": {
+        "pdf": "{input}"
+      },
+      "output": "binary",
+      "saveExt": "docx",
+      "timeoutMs": 120000
+    }
+  ],
+  "columns": [
+    {
+      "name": "저장 파일",
+      "path": [
+        "저장파일"
+      ]
+    },
+    {
+      "name": "크기(bytes)",
+      "path": [
+        "파일크기"
+      ],
+      "fmt": "num"
+    }
+  ]
+}
